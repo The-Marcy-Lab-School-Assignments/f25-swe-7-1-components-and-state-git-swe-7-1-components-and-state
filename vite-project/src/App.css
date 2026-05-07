@@ -1,0 +1,121 @@
+/* App container */
+.app-container {
+  min-height: 100vh;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.app-container.light {
+  background: white;
+  color: black;
+}
+
+.app-container.dark {
+  background: black;
+  color: white;
+}
+
+/* Themes */
+.language-btn {
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 8px;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.dark .language-btn {
+  background-color: #444;
+  color: white;
+}
+
+
+.dark .history li {
+  color: #ddd;
+}
+
+.dark .size-controls button {
+  background: #059669;
+  color: white;
+}
+
+.dark .history button {
+  background: #333;
+  color: white;
+}
+
+/* Hover effect (you already had this idea 👍) */
+.language-btn:hover,
+.size-controls button:hover,
+.theme-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.language-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.dark .language-btn:hover {
+  background-color: #555;
+}
+
+.language-btn:hover {
+  background-color: #ddd;
+}
+
+.language-btn.active {
+  background: #4f46e5;
+  color: white;
+}
+
+.size-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.size-controls button {
+  background: #10b981;
+  color: white;
+  font-size: 18px;
+}
+
+.history {
+  text-align: center;
+}
+
+.history button {
+  margin-top: 10px;
+  padding: 6px 10px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.history li {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+h2 {
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.theme-btn {
+  background: #facc15;
+  color: black;
+}
+
+.dark .theme-btn {
+  background: #374151;
+  color: white;
+}
